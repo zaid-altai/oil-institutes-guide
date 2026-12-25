@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "دليل معاهد النفط",
+    "slug": "oil-institutes-guide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./images/icon.png",
+    "android": {
+      "package": "com.example.oilguide",
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "plugins": [
+      "expo-status-bar",
+      "expo-asset",
+      "expo-sharing",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./images/open.png",
+          "imageWidth": 180,
+          "resizeMode": "contain"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5ba65b97-aa66-4421-bd83-395281a7fbee"
+      }
+    }
+  }
+}

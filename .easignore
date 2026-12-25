@@ -1,0 +1,75 @@
+
+# Dependencies
+node_modules/
+
+# Git repository and history
+.git
+.git/
+
+# Expo cache
+.expo/
+.expo-shared/
+
+# EAS inspection output
+/eas-archive/
+
+# Development tools
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary folders
+tmp/
+temp/
+.cache/
+.cache-loader/
+
+# Tests and coverage
+__tests__/
+coverage/
+*.test.js
+*.spec.js
+*.test.jsx
+*.spec.jsx
+
+# Documentation and development files
+README*
+CHANGELOG*
+CONTRIBUTING*
+docs/
+screenshots/
+
+# Backup files
+*.bak
+*.old
+*.orig
+*.tmp
+*.swp
+*.zip
+*.rar
+*.7z
+
+# Old builds
+dist/
+build/
+web-build/
+
+# Android and iOS generated files
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/build/
+
+# Editor and system metadata
+*.iml
+*.suo
+*.user
